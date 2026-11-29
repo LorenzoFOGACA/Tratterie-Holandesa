@@ -1,0 +1,38 @@
+:root {
+  /* Paleta Obrigatória — Tratterie Holandesa */
+  --color-navy: #142B35;
+  --color-navy-deep: #0D1E26;
+  --color-navy-elevated: #1A3642;
+  --color-wine: #762D36;
+  --color-wine-deep: #5C2129;
+  --color-cream: #F1EBDD;
+  --color-cream-soft: #E5DEC9;
+  --color-gold: #D5BFA0;
+  --color-gold-muted: rgba(213, 191, 160, 0.28);
+  --color-green: #253D32;
+  --color-green-deep: #1B2E26;
+
+  /* Tipografia */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Escala Fluida */
+  --text-xs: clamp(0.72rem, 0.7rem + 0.12vw, 0.78rem);
+  --text-sm: clamp(0.84rem, 0.81rem + 0.15vw, 0.92rem);
+  --text-base: clamp(0.97rem, 0.94rem + 0.2vw, 1.05rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.32rem);
+  --text-xl: clamp(1.45rem, 1.25rem + 0.85vw, 2rem);
+  --text-2xl: clamp(2rem, 1.55rem + 1.8vw, 3.1rem);
+  --text-hero: clamp(2.65rem, 2rem + 3.1vw, 5.1rem);
+
+  /* Espaçamento & Layout */
+  --container-max: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4.5rem, 8vw, 8.5rem);
+
+  /* Bordas e Transições */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 0.45s var(--ease-luxury);
+}
