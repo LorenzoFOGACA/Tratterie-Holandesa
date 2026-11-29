@@ -1,4 +1,5 @@
 import React from 'react';
+import { StaffPortal } from './staff/StaffPortal';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { ExperienceSection } from './components/ExperienceSection';
@@ -11,10 +12,11 @@ import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 
 export const App: React.FC = () => {
+  if (window.location.pathname.startsWith('/staff')) return <StaffPortal />;
   return (
     <>
       <Navbar />
-      <main>
+      <main><div style={{padding:16,display:'flex',gap:16,flexWrap:'wrap'}}><a href="/reservations">Reservar mesa</a><a href="/events">Eventos</a><a href="/private-events">Alugue nosso restaurante</a><a href="/staff">Área interna</a></div>
         <HeroSection />
         <div className="hairline-divider" />
         <ExperienceSection />
